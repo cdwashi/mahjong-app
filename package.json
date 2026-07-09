@@ -1,0 +1,25 @@
+{
+  "name": "mahjong-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "American Mah Jongg Simulator & Strategy Assistant — single player + Lightbulb (M2). Owner: Laura. Programmer: Chuck.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "next": "14.2.21",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5.6.0",
+    "vitest": "^3.0.0"
+  }
+}

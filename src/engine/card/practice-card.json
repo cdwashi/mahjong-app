@@ -1,0 +1,200 @@
+{
+  "edition": "PRACTICE-1",
+  "schemaVersion": 2,
+  "comment": "Original practice card for engine development and testing. NOT the NMJL card and not derived from it — a fixture designed to exercise every structural feature: soap-as-zero, flowers, any-wind/any-dragon, dragon-matching-suit, like numbers, consecutive runs, quints, concealed hands, singles, and multi-suit constraints. Replace/augment with the transcribed 2026 card JSON when ready.",
+  "hands": [
+    {
+      "id": "pr-year-1",
+      "category": "YEAR",
+      "name": "YEAR #1",
+      "value": 25,
+      "concealed": false,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "kong", "tile": "F", "suit": null },
+        { "kind": "single", "tile": "2", "suit": "S1" },
+        { "kind": "single", "tile": "0", "suit": null },
+        { "kind": "single", "tile": "2", "suit": "S1" },
+        { "kind": "single", "tile": "6", "suit": "S1" },
+        { "kind": "pung", "tile": "2", "suit": "S2" },
+        { "kind": "pung", "tile": "6", "suit": "S3" }
+      ],
+      "notes": "FFFF 2026 222 666 — year digits are singles; 0 is the soap. Jokers only in the pungs/kong."
+    },
+    {
+      "id": "pr-like-1",
+      "category": "ANY LIKE NUMBERS",
+      "name": "ANY LIKE NUMBERS #1",
+      "value": 30,
+      "concealed": false,
+      "flags": { "consecutiveRun": false, "likeNumbers": true },
+      "groups": [
+        { "kind": "kong", "tile": "5", "suit": "S1" },
+        { "kind": "pung", "tile": "5", "suit": "S2" },
+        { "kind": "pung", "tile": "5", "suit": "S3" },
+        { "kind": "pair", "tile": "F", "suit": null },
+        { "kind": "pair", "tile": "AW", "suit": null }
+      ],
+      "notes": "NNNN NNN NNN FF WW — the printed 5s stand for any one number, three suits."
+    },
+    {
+      "id": "pr-consec-1",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #1",
+      "value": 25,
+      "concealed": false,
+      "flags": { "consecutiveRun": true, "likeNumbers": false },
+      "groups": [
+        { "kind": "pung", "tile": "1", "suit": "S1" },
+        { "kind": "pung", "tile": "2", "suit": "S1" },
+        { "kind": "pair", "tile": "3", "suit": "S1" },
+        { "kind": "pung", "tile": "4", "suit": "S1" },
+        { "kind": "pung", "tile": "5", "suit": "S1" }
+      ],
+      "notes": "111 222 33 444 555 in one suit — any run of five (1-5 through 5-9)."
+    },
+    {
+      "id": "pr-consec-2",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #2",
+      "value": 30,
+      "concealed": false,
+      "flags": { "consecutiveRun": true, "likeNumbers": false },
+      "groups": [
+        { "kind": "pung", "tile": "1", "suit": "S1" },
+        { "kind": "kong", "tile": "2", "suit": "S2" },
+        { "kind": "pung", "tile": "3", "suit": "S3" },
+        { "kind": "kong", "tile": "4", "suit": "S1" }
+      ],
+      "notes": "111 2222 333 4444 — three suits, any run of four."
+    },
+    {
+      "id": "pr-quint-1",
+      "category": "QUINTS",
+      "name": "QUINTS #1",
+      "value": 50,
+      "concealed": false,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "quint", "tile": "4", "suit": "S1" },
+        { "kind": "quint", "tile": "5", "suit": "S2" },
+        { "kind": "kong", "tile": "F", "suit": null }
+      ],
+      "notes": "44444 55555 FFFF — quints require jokers (only 4 naturals exist)."
+    },
+    {
+      "id": "pr-winds-1",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #1",
+      "value": 30,
+      "concealed": false,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "pung", "tile": "N", "suit": null },
+        { "kind": "pung", "tile": "E", "suit": null },
+        { "kind": "pung", "tile": "W", "suit": null },
+        { "kind": "pung", "tile": "S", "suit": null },
+        { "kind": "pair", "tile": "AD", "suit": null }
+      ],
+      "notes": "NNN EEE WWW SSS DD — pair of any one dragon."
+    },
+    {
+      "id": "pr-dragons-1",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #2",
+      "value": 30,
+      "concealed": false,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "pung", "tile": "2", "suit": "S1" },
+        { "kind": "kong", "tile": "DM", "suit": "S1" },
+        { "kind": "pung", "tile": "4", "suit": "S2" },
+        { "kind": "kong", "tile": "DM", "suit": "S2" }
+      ],
+      "notes": "222 DDDD 444 DDDD — dragons match their suit's color (R↔Craks, G↔Bams, Soap↔Dots)."
+    },
+    {
+      "id": "pr-even-1",
+      "category": "2468",
+      "name": "2468 #1",
+      "value": 25,
+      "concealed": false,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "pung", "tile": "2", "suit": "S1" },
+        { "kind": "kong", "tile": "4", "suit": "S1" },
+        { "kind": "pung", "tile": "6", "suit": "S1" },
+        { "kind": "kong", "tile": "8", "suit": "S1" }
+      ],
+      "notes": "222 4444 666 8888 — one suit."
+    },
+    {
+      "id": "pr-odd-1",
+      "category": "13579",
+      "name": "13579 #1",
+      "value": 30,
+      "concealed": false,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "pung", "tile": "1", "suit": "S1" },
+        { "kind": "pair", "tile": "3", "suit": "S1" },
+        { "kind": "pung", "tile": "5", "suit": "S2" },
+        { "kind": "pair", "tile": "7", "suit": "S2" },
+        { "kind": "kong", "tile": "9", "suit": "S3" }
+      ],
+      "notes": "111 33 555 77 9999 — three suits."
+    },
+    {
+      "id": "pr-369-1",
+      "category": "369",
+      "name": "369 #1",
+      "value": 25,
+      "concealed": false,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "pung", "tile": "3", "suit": "S1" },
+        { "kind": "pair", "tile": "3", "suit": "S2" },
+        { "kind": "pung", "tile": "6", "suit": "S2" },
+        { "kind": "kong", "tile": "9", "suit": "S3" },
+        { "kind": "pair", "tile": "F", "suit": null }
+      ],
+      "notes": "333 33 666 9999 FF — mixed suits."
+    },
+    {
+      "id": "pr-sp-1",
+      "category": "SINGLES AND PAIRS",
+      "name": "SINGLES AND PAIRS #1",
+      "value": 50,
+      "concealed": true,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "pair", "tile": "1", "suit": "S1" },
+        { "kind": "pair", "tile": "3", "suit": "S1" },
+        { "kind": "pair", "tile": "5", "suit": "S1" },
+        { "kind": "pair", "tile": "7", "suit": "S1" },
+        { "kind": "pair", "tile": "9", "suit": "S1" },
+        { "kind": "pair", "tile": "F", "suit": null },
+        { "kind": "pair", "tile": "DR", "suit": null }
+      ],
+      "notes": "Concealed; all pairs — jokers impossible, so always jokerless when won."
+    },
+    {
+      "id": "pr-special-1",
+      "category": "SPECIAL HANDS",
+      "name": "SPECIAL #1",
+      "value": 75,
+      "concealed": true,
+      "flags": { "consecutiveRun": false, "likeNumbers": false },
+      "groups": [
+        { "kind": "single", "tile": "N", "suit": null },
+        { "kind": "single", "tile": "E", "suit": null },
+        { "kind": "single", "tile": "W", "suit": null },
+        { "kind": "single", "tile": "S", "suit": null },
+        { "kind": "pair", "tile": "F", "suit": null },
+        { "kind": "kong", "tile": "1", "suit": "S1" },
+        { "kind": "kong", "tile": "9", "suit": "S1" }
+      ],
+      "notes": "N E W S FF 1111 9999 — wind singles cannot use jokers."
+    }
+  ]
+}

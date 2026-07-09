@@ -1,0 +1,2492 @@
+{
+  "edition": "2026",
+  "schemaVersion": 2,
+  "generated": "2026-07-08T01:06:52.390Z",
+  "hands": [
+    {
+      "id": "h_mramrsd7_nyeqa",
+      "category": "YEAR",
+      "name": "YEAR #1",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "0",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "6",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mramvkrv_yk1d9",
+      "category": "YEAR",
+      "name": "YEAR #2",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "0",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "DM",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits with Matching Dragons, Kong 2 or 6"
+    },
+    {
+      "id": "h_mramz3bl_0vajl",
+      "category": "YEAR",
+      "name": "YEAR #3",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "0",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "6",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits"
+    },
+    {
+      "id": "h_mran1dox_je077",
+      "category": "YEAR",
+      "name": "YEAR #4",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "0",
+          "suit": null
+        },
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S2"
+        },
+        {
+          "kind": "single",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "E",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "W",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "S",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mran4miv_3cugw",
+      "category": "2468",
+      "name": "2468 #1",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "4",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "6",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "8",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 1 suit"
+    },
+    {
+      "id": "h_mran7eqv_4kn5y",
+      "category": "2468",
+      "name": "2468 #2",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "4",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "6",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "8",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mran8ayl_llgmi",
+      "category": "2468",
+      "name": "2468 #3",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "4",
+          "suit": "S2"
+        },
+        {
+          "kind": "pair",
+          "tile": "6",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "8",
+          "suit": "S3"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mrancg84_q1mmp",
+      "category": "2468",
+      "name": "2468 #4",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "E",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "4",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "8",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "W",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 1 suit, east and west only"
+    },
+    {
+      "id": "h_mranfldf_6hyeg",
+      "category": "2468",
+      "name": "2468 #5",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "DM",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "8",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits with matching dragons, these numbers only"
+    },
+    {
+      "id": "h_mranj05x_x4e0m",
+      "category": "2468",
+      "name": "2468 #6",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "4",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "8",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 1 suit"
+    },
+    {
+      "id": "h_mrankuhn_dv3hs",
+      "category": "2468",
+      "name": "2468 #7",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "4",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "8",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "single",
+          "tile": "DM",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits: Like kongs 2,4,6,8 with matching dragon"
+    },
+    {
+      "id": "h_mranvpge_om1om",
+      "category": "2468",
+      "name": "2468 #8",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "4",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "8",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any two suits, kong 2, 4, 6, 8"
+    },
+    {
+      "id": "h_mrany171_1zuo0",
+      "category": "2468",
+      "name": "2468 #9",
+      "value": 30,
+      "concealed": true,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "4",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "8",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "single",
+          "tile": "4",
+          "suit": "S2"
+        },
+        {
+          "kind": "single",
+          "tile": "6",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "8",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mrao0jqu_gahc9",
+      "category": "ANY LIKE NUMBERS",
+      "name": "ANY LIKE NUMBERS #1",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "sextet",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mrao4ilq_khzbv",
+      "category": "ANY LIKE NUMBERS",
+      "name": "ANY LIKE NUMBERS #2",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "DM",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "1",
+          "suit": "S2"
+        },
+        {
+          "kind": "single",
+          "tile": "DM",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits with matching dragon"
+    },
+    {
+      "id": "h_mrao6qzx_3vatf",
+      "category": "ANY LIKE NUMBERS",
+      "name": "ANY LIKE NUMBERS #3",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "AD",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits with any dragon"
+    },
+    {
+      "id": "h_mraxbr8u_ysolc",
+      "category": "QUINTS",
+      "name": "QUINTS #1",
+      "value": 40,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "quint",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S2"
+        },
+        {
+          "kind": "quint",
+          "tile": "1",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits Any like numbers"
+    },
+    {
+      "id": "h_mraxd4r9_mrce0",
+      "category": "QUINTS",
+      "name": "QUINTS #2",
+      "value": 50,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "quint",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "quint",
+          "tile": "3",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 1 suit, any 3 consecutive numbers"
+    },
+    {
+      "id": "h_mraxetj8_4movr",
+      "category": "QUINTS",
+      "name": "QUINTS #3",
+      "value": 40,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "quint",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "quint",
+          "tile": "4",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "AD",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 numbers in any 1 suit with kong of opposite color dragons"
+    },
+    {
+      "id": "h_mraxgzzf_qtwrr",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #1",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "4",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "5",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any one suit these numbers only"
+    },
+    {
+      "id": "h_mraxig1m_i7v3i",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #2",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "5",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "7",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "8",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any one suit these numbers only"
+    },
+    {
+      "id": "h_mraxjptv_ohueg",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #3",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "4",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "5",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": ""
+    },
+    {
+      "id": "h_mraxlq2x_l5x4z",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #4",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "single",
+          "tile": "3",
+          "suit": "S2"
+        },
+        {
+          "kind": "single",
+          "tile": "4",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "5",
+          "suit": "S3"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any two suits any 5 consecutive numbers"
+    },
+    {
+      "id": "h_mraxnngp_m5n5p",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #5",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "1",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "3",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits any 3 consecutive numbers"
+    },
+    {
+      "id": "h_mraxpxkw_yx5f2",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #6",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "4",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 1 suit any 4 consecutive numbers"
+    },
+    {
+      "id": "h_mraxr9jb_mispb",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #7",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "3",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "4",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits any 4 consecutive numbers"
+    },
+    {
+      "id": "h_mraxs1d3_tpn87",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #8",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "one suit, any run, dragons match"
+    },
+    {
+      "id": "h_mraxtfkm_g5gzw",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #9",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "2 suits, any run, dragons have to match middle pair."
+    },
+    {
+      "id": "h_mraxvvgc_3dguw",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #10",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "sextet",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any one suit any 2 consecutive numbers.  "
+    },
+    {
+      "id": "h_mrb25osn_trxol",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #11",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "3",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "any suit, any 3 consecutive numbers"
+    },
+    {
+      "id": "h_mrb279w8_u23bz",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #12",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "3",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "any 3 suits, any 3 consecutive numbers"
+    },
+    {
+      "id": "h_mrb282yp_ig0b3",
+      "category": "CONSECUTIVE RUN",
+      "name": "CONSECUTIVE RUN #13",
+      "value": 35,
+      "concealed": true,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "single",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "1",
+          "suit": "S2"
+        },
+        {
+          "kind": "pair",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S2"
+        },
+        {
+          "kind": "pair",
+          "tile": "4",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits any 4 consecutive numbers"
+    },
+    {
+      "id": "h_mrb2j216_hhmn6",
+      "category": "13579",
+      "name": "13579 #1",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "5",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "7",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any suit"
+    },
+    {
+      "id": "h_mrb2ng9h_l0ytj",
+      "category": "13579",
+      "name": "13579 #2",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "5",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "7",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits"
+    },
+    {
+      "id": "h_mrb2qgcr_fh0sh",
+      "category": "13579",
+      "name": "13579 #3",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "3",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "5",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mrb2rnt7_htmic",
+      "category": "13579",
+      "name": "13579 #4",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "5",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "7",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "7",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mrb2srkb_y0icx",
+      "category": "13579",
+      "name": "13579 #5",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "5",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "S",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 1 suit North and south winds only"
+    },
+    {
+      "id": "h_mrb3fbnt_jhnn1",
+      "category": "13579",
+      "name": "13579 #6",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "5",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "7",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "S",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any one suit, north and south winds only"
+    },
+    {
+      "id": "h_mrb3h2eo_9v48r",
+      "category": "13579",
+      "name": "13579 #7",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "single",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "5",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "7",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "9",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits, pair any odd number, kongs have to match the pair"
+    },
+    {
+      "id": "h_mrb3vady_r1kaa",
+      "category": "13579",
+      "name": "13579 #8",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "5",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any one suit with matching dragon"
+    },
+    {
+      "id": "h_mrb3wtgq_cnu7c",
+      "category": "13579",
+      "name": "13579 #9",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "5",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "7",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "9",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any one suit with matching dragon"
+    },
+    {
+      "id": "h_mrbbckl1_bmh5x",
+      "category": "13579",
+      "name": "13579 #10",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "1",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "5",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any three suits"
+    },
+    {
+      "id": "h_mrbbe3xq_2jbxl",
+      "category": "13579",
+      "name": "13579 #11",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "5",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "7",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "5",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "7",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any three suits"
+    },
+    {
+      "id": "h_mrbbf2h2_ddw0i",
+      "category": "13579",
+      "name": "13579 #12",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "5",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "7",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "any suit"
+    },
+    {
+      "id": "h_mrbbgbdp_trzk7",
+      "category": "13579",
+      "name": "13579 #13",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S2"
+        },
+        {
+          "kind": "pair",
+          "tile": "5",
+          "suit": "S2"
+        },
+        {
+          "kind": "pair",
+          "tile": "7",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S3"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 2 suits"
+    },
+    {
+      "id": "h_mrbbhsd2_3lm8p",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #1",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "kong",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "pung",
+          "tile": "E",
+          "suit": null
+        },
+        {
+          "kind": "pung",
+          "tile": "W",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "S",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": ""
+    },
+    {
+      "id": "h_mrbbj2py_xoos5",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #2",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "E",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "W",
+          "suit": null
+        },
+        {
+          "kind": "pung",
+          "tile": "S",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": ""
+    },
+    {
+      "id": "h_mrbbjm4m_0u8xj",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #3",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "single",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "4",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "AD",
+          "suit": null
+        },
+        {
+          "kind": "pung",
+          "tile": "AD",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "AD",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 4 consecutive numbers in any suit, pungs and kong of any 3 different dragons"
+    },
+    {
+      "id": "h_mrbbm2um_3uihv",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #4",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "S",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any like odd numbers in any two suits"
+    },
+    {
+      "id": "h_mrbbmvqm_ymfzx",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #5",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "E",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "2",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "W",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any like even numbers in any two suits"
+    },
+    {
+      "id": "h_mrbbo88v_ghq75",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #6",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "AW",
+          "suit": null
+        },
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "AD",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any wind any dragon"
+    },
+    {
+      "id": "h_mrbbpfa8_uzpw0",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #7",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "single",
+          "tile": "1",
+          "suit": "S1"
+        },
+        {
+          "kind": "single",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "2",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "E",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "W",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "4",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "S",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any one suit, these numbers only"
+    },
+    {
+      "id": "h_mrbbr5hy_ybe7c",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #8",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "S",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "AD",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "AD",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any two dragons"
+    },
+    {
+      "id": "h_mrbbtt0w_4l4rs",
+      "category": "WINDS - DRAGONS",
+      "name": "WINDS - DRAGONS #9",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "E",
+          "suit": null
+        },
+        {
+          "kind": "kong",
+          "tile": "W",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "AD",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "AD",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any two dragons"
+    },
+    {
+      "id": "h_mrbbu5dc_7u7gw",
+      "category": "369",
+      "name": "369 #1",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "6",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S2"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any two suits"
+    },
+    {
+      "id": "h_mrbcqybm_l9pc5",
+      "category": "369",
+      "name": "369 #2",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "6",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any three suits"
+    },
+    {
+      "id": "h_mrbcrd4y_d76ak",
+      "category": "369",
+      "name": "369 #3",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "3",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "9",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any 3 suits\n"
+    },
+    {
+      "id": "h_mrbcsmgw_n15zz",
+      "category": "369",
+      "name": "369 #4",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S1"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S1"
+        },
+        {
+          "kind": "pair",
+          "tile": "9",
+          "suit": "S1"
+        },
+        {
+          "kind": "kong",
+          "tile": "DM",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "1 suit with matching dragon"
+    },
+    {
+      "id": "h_mrbctn67_3u6i5",
+      "category": "369",
+      "name": "369 #5",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pung",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "9",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "AD",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "1 suit with opposing dragons"
+    },
+    {
+      "id": "h_mrbcumx4_2kxpk",
+      "category": "369",
+      "name": "369 #6",
+      "value": 30,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "pair",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "pung",
+          "tile": "6",
+          "suit": "S2"
+        },
+        {
+          "kind": "pung",
+          "tile": "9",
+          "suit": "S2"
+        },
+        {
+          "kind": "single",
+          "tile": "N",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "E",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "W",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "S",
+          "suit": null
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "Any two suits"
+    },
+    {
+      "id": "h_mrbcwicx_nim7k",
+      "category": "369",
+      "name": "369 #7",
+      "value": 25,
+      "concealed": false,
+      "flags": {
+        "consecutiveRun": false,
+        "likeNumbers": false
+      },
+      "groups": [
+        {
+          "kind": "pair",
+          "tile": "F",
+          "suit": null
+        },
+        {
+          "kind": "single",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "3",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "6",
+          "suit": "S3"
+        },
+        {
+          "kind": "single",
+          "tile": "9",
+          "suit": "S3"
+        },
+        {
+          "kind": "kong",
+          "tile": "3",
+          "suit": "S2"
+        },
+        {
+          "kind": "kong",
+          "tile": "3",
+          "suit": "S1"
+        }
+      ],
+      "tileTotal": 14,
+      "notes": "any 3 suits, pair 3, 6, or 9, kongs match pair"
+    }
+  ]
+}
